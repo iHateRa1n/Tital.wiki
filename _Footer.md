@@ -1,0 +1,1 @@
+Tital Software is licensed under 'The Unlicense'. Basically, do anything you want with it, HOWEVER I AM NOT RESPONSIBLE FOR ANYTHING DONE WITH THIS SOFTWARE. physmem (the local privilege escalator used in Tital) was created by Brandon Azad; NOT ME.
